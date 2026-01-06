@@ -46,7 +46,7 @@ Bases—
 
 Special variables is a unique way to nest any variable type with an added 'kind'. For its purpose in Fugue, special variables are used primarily in terminal colors, such as `@red` or `@blue`, where the `print()` function that takes this variable is told what to do with the primitive number type contained, that being 'color'. In this way, it is a new way to tell your code to do things based on added context.
 
-All special variables are preceded by an `@` symbol. If the `@` symbol is not included, it will return it's nested value.
+All special variables are preceded by an `@` symbol. If the `@` symbol is not included, it will return the nested value.
 
 ```js
 print(@lime, 'hello!'); ~ expected to print 'hello!' in lime color. ~
