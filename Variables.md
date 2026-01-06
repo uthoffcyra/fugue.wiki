@@ -59,14 +59,14 @@ To String—
 
 ```js
 ~ takes any value, returns string value ~
-_str(124)
-_str(true)
+String(124)
+String(true)
 ```
 
 To Special—
 
 ```js
 ~ takes 'kind' as string, and 'value' ~
-let lime = _special('color', 32);
+let lime = Special('color', 32);
 print(@lime, 'this text is lime colored!'); 
 ```
