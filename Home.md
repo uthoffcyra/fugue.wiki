@@ -1,1 +1,1 @@
-Welcome to the fugue wiki!
+Fugue is an interpreted programming language created with lua, purpose-designed around the [CC:Tweaked](https://modrinth.com/mod/cc-tweaked) mod for Minecraft, with an emphasis on smaller keywords, shortcuts for common actions, and custom event-loop objects made for interacting with the in-game world.
